@@ -3,63 +3,62 @@
 
 全局配置选项
 var defaults = {
-    <br>
-    data: undefined,      <br>
+    data: undefined,
    
-    lang: 'cn',    <br>
-    <br>
+    lang: 'cn',  
+     
     multiple: false,  
-       <br>
+      
     pagination: true,
-        <br>
+      
     dropButton: true,
-       <br>
+     
     listSize: 10,
-        <br>
+      
     multipleControlbar: true,
-        <br>
+      
     maxSelectLimit: 0,
-       <br>
+     
     selectToCloseList: false,
-        <br>
+      
     initRecord: undefined,
-        <br>
+      
     dbTable: 'tbl',
-        <br>
+       
     keyField: 'id',
-       <br>
+      
     showField: 'name',
-        <br>
+      
     searchField: undefined,
-        <br>
+       
     andOr: 'AND',
-        <br>
+      
     orderBy: false,
-        <br>
+       
     pageSize: 10,
-       <br>
+      
     params: undefined,
-        <br>
+       
     formatItem: undefined,
-       <br>
+      
     autoFillResult: false,
-       <br>
+       
     autoSelectFirst: false,
-       <br>
+      
     noResultClean: true,
-        <br>
+       
     selectOnly: false,
-        <br>
+       
     inputDelay: 0.5,
-        <br>
+        
     eSelect: undefined,
-      <br>
+     
     eOpen: undefined,
-        <br>
+      
     eAjaxSuccess: undefined,
-        <br>
+       
     eTagRemove: undefined,
-        <br>
+       
     eClear: undefined
   }
 
